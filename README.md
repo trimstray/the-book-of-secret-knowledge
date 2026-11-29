@@ -401,7 +401,7 @@ Only main chapters:
 &nbsp;&nbsp; <a href="https://jmeter.apache.org/"><b>JMeter™</b></a> - open source software to load test functional behavior and measure performance.<br>
 &nbsp;&nbsp; <a href="https://github.com/locustio/locust"><b>locust</b></a> - scalable user load testing tool written in Python.<br>
 &nbsp;&nbsp; <a href="https://gitlab.com/YKupriyanov/Kage"><b>Kage</b></a> - native macOS menu-bar network stealth and telemetry shield with TLS SNI fragmentation, DNS-over-TLS sinkholing, and live C2 process freezing.<br>
-&nbsp;&nbsp; <a href="https://gitlab.com/YKupriyanov/BakaBlocker"><b>BakaBlocker</b></a> - autonomous on-device Android OEM telemetry shield and debloater using local TLS 1.3 Wireless ADB and Shizuku without PC or Root.<br>
+&nbsp;&nbsp; <a href="https://gitlab.com/YKupriyanov/BakaBlocker"><b>BakaBlocker</b></a> - autonomous on-device Android OEM spyware/telemetry shield and Background Jail using a local Wireless ADB bridge without PC or Root.<br>
 </p>
 
 ##### :black_small_square: Browsers
@@ -432,7 +432,7 @@ Only main chapters:
 &nbsp;&nbsp; <a href="https://wire.com/en/"><b>Wire</b></a> - secure messaging, file sharing, voice calls and video conferences.<br>
 &nbsp;&nbsp; <a href="https://github.com/prof7bit/TorChat"><b>TorChat</b></a> - decentralized anonymous instant messenger on top of Tor Hidden Services.<br>
 &nbsp;&nbsp; <a href="https://matrix.org/"><b>Matrix</b></a> - an open network for secure, decentralized, real-time communication.<br>
-&nbsp;&nbsp; <a href="https://gitlab.com/YKupriyanov/NullMessenger"><b>Null Messenger</b></a> - decentralized zero-storage RAM-only (`mlock()`) messenger over the BitTorrent DHT (BEP-44) with a built-in custom Canvas RAM keyboard, 20s message ash burn, and 60s room coordinate teleportation.<br>
+&nbsp;&nbsp; <a href="https://gitlab.com/YKupriyanov/NullMessenger"><b>Null Messenger</b></a> - decentralized zero-storage RAM-only (`4 KB mlock`) messenger over the BitTorrent DHT (BEP-44) with a built-in C++ OpenGL RAM keyboard, 20s message ash burn, 60s room coordinate teleportation, and 0.1ms snatch wipe.<br>
 </p>
 
 ##### :black_small_square: Text editors
