@@ -483,6 +483,7 @@ Only main chapters:
 &nbsp;&nbsp; <a href="https://securitytxt.org/"><b>security.txt</b></a> - a proposed standard (generator) which allows websites to define security policies.<br>
 &nbsp;&nbsp; <a href="https://github.com/mozilla/ssl-config-generator"><b>ssl-config-generator</b></a> - help you follow the Mozilla Server Side TLS configuration guidelines.<br>
 &nbsp;&nbsp; <a href="https://github.com/mjol/TLScan"><b>TLScan</b></a> - pure python, SSL/TLS protocol and cipher scanner/enumerator.<br>
+&nbsp;&nbsp; <a href="https://x402.fored.id"><b>oleg-x402-tools</b></a> - deterministic x402 payment-gated security and developer utility APIs & MCP tools.<br>
 </p>
 
 ##### :black_small_square: HTTP Headers & Web Linters
