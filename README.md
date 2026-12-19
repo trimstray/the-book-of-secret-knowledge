@@ -8,6 +8,7 @@
 
 <h4 align="center">A collection of inspiring lists, manuals, cheatsheets, blogs, hacks, one-liners, cli/web tools, and more.</h4>
 
+&nbsp;&nbsp; <a href="https://isdownnow.com/"><b>IsDownNow</b></a> - free real-time website status checker and live outage monitor tracking 3,226+ services.<br>
 <br>
 
 <p align="center">
