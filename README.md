@@ -1508,6 +1508,7 @@ AWS deployment tool.<br>
 &nbsp;&nbsp; <a href="https://packetstormsecurity.com/"><b>Packet Storm</b></a> - information security services, news, files, tools, exploits, advisories and whitepapers.<br>
 &nbsp;&nbsp; <a href="https://sekurak.pl/"><b>Sekurak</b></a> - about security, penetration tests, vulnerabilities and many others (PL/EN).<br>
 &nbsp;&nbsp; <a href="https://nfsec.pl/"><b>nf.sec</b></a> - basic aspects and mechanisms of Linux operating system security (PL).<br>
+&nbsp;&nbsp; <a href="https://xcelcor.com/"><b>Xcelcor</b></a> - security news and plain-English help for homes and small offices: scams going around, data breaches, exploited flaws and free checks for phone numbers, websites and email.<br>
 </p>
 
 ##### :black_small_square: Other/All-in-one
