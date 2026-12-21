@@ -440,6 +440,12 @@ Only main chapters:
 &nbsp;&nbsp; <a href="https://atom.io/"><b>Atom</b></a> - a hackable text editor for the 21st Century.<br>
 </p>
 
+##### :black_small_square: Virtualization & Sandboxes
+
+<p>
+&nbsp;&nbsp; <a href="https://goldvmmanager.com/"><b>Gold VM Manager</b></a> - is a free, open-source macOS (Apple Silicon) & Windows app that runs coding agents such as Claude Code inside isolated VMs: each VM has its own proxy and environment while the host stays untouched, with one-sentence task dispatch and up to 5 concurrent runs per VM.<br>
+</p>
+
 #### Web Tools &nbsp;[<sup>[TOC]</sup>](#anger-table-of-contents)
 
 ##### :black_small_square: Browsers
