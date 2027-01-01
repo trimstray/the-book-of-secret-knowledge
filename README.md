@@ -60,16 +60,16 @@ All **suggestions/PR** are welcome!
 
 This project exists thanks to all the people who contribute.
 
-<a href="https://github.com/trimstray/the-book-of-secret-knowledge/graphs/contributors"><img src="https://opencollective.com/the-book-of-secret-knowledge/contributors.svg?width=890&button=false"></a>
+<a href="https://github.com/trimstray/the-book-of-secret-knowledge/graphs/contributors"><img alt="View code contributors on GitHub" src="https://opencollective.com/the-book-of-secret-knowledge/contributors.svg?width=890&button=false"></a>
 
 ### Financial Contributors
 
 <p align="left">
-  <a href="https://opencollective.com/the-book-of-secret-knowledge" alt="Financial Contributors on Open Collective">
-    <img src="https://img.shields.io/opencollective/backers/the-book-of-secret-knowledge?style=for-the-badge&color=FF4500&labelColor=A9A9A9"></a>
+  <a href="https://opencollective.com/the-book-of-secret-knowledge">
+    <img alt="View backers on Open Collective" src="https://img.shields.io/opencollective/backers/the-book-of-secret-knowledge?style=for-the-badge&color=FF4500&labelColor=A9A9A9">
   </a>
-  <a href="https://opencollective.com/the-book-of-secret-knowledge" alt="Financial Contributors on Open Collective">
-    <img src="https://img.shields.io/opencollective/sponsors/the-book-of-secret-knowledge?style=for-the-badge&color=FF4500&labelColor=A9A9A9"></a>
+  <a href="https://opencollective.com/the-book-of-secret-knowledge">
+    <img alt="View sponsors on Open Collective" src="https://img.shields.io/opencollective/sponsors/the-book-of-secret-knowledge?style=for-the-badge&color=FF4500&labelColor=A9A9A9">
   </a>
 </p>
 
